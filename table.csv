@@ -1,0 +1,20 @@
+Role,Permissions / Allowed Actions
+ADMIN,"Full access:
+• CRUD on products
+• CRUD on users
+• View & manage all orders
+• View & manage all payments
+• View analytics (optional)"
+CUSTOMER,"• Browse & search products
+• View product details
+• Add/remove/update cart
+• Manage wishlist
+• Place order
+• View own order history
+• View & update own profile
+• Submit reviews/ratings (optional future)"
+SALES,"• View all orders
+• Update order status (e.g., confirm, prepare for shipping)
+• View customer details related to orders (limited)"
+TECHNICIAN (optional – can be removed if not needed),"• View support tickets / service requests (if you add after-sales support module later)
+• Update ticket status"
